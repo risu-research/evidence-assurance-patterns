@@ -1,0 +1,8 @@
+{
+  "files": {
+    "jsonschema/_types.py": "7ff9e44c36eb8dadc4ddfb083530bbdf2fe03174d4db5d08fc7eea2b434ddf47",
+    "jsonschema/tests/test_types.py": "705e752930e676cc74e8cac87387d72add17f5f22c560c39ba14fc09a9956bc5"
+  },
+  "package": "jsonschema",
+  "version": "4.26.0"
+}

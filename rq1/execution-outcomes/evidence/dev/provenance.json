@@ -1,0 +1,8 @@
+{
+  "files": {
+    "networkx/algorithms/boundary.py": "ab726d5acb269fdc820769817648ca66391ac66061906f7f7493b39ae262428b",
+    "networkx/algorithms/tests/test_boundary.py": "d4e489877d85605840558079ceac6164611764b4b41cfa7d92f7c766f5a60f7a"
+  },
+  "package": "networkx",
+  "version": "3.6.1"
+}

@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "coverage",
+    "run",
+    "--include=/tmp/b196-y4wvhjr2/repo/jsonschema/_types.py",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--assert=plain",
+    "--junitxml=/mnt/data/b196_work/evidence/eval/runs/alt/junit.xml",
+    "/tmp/b196-y4wvhjr2/repo/jsonschema/tests/test_types.py::TestTypeChecker::test_is_unknown_type"
+  ],
+  "elapsed_ms": 3600.818654,
+  "git_status": "",
+  "head": "4c8721ea5e5f2ebc0be5511ca71bf5f3849b079d",
+  "rc": 0
+}

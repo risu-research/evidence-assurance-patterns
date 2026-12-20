@@ -1,0 +1,6 @@
+Name                                                            Stmts   Miss  Cover
+-----------------------------------------------------------------------------------
+/opt/pyvenv/lib/python3.13/site-packages/jsonschema/_types.py      59     18    69%
+-----------------------------------------------------------------------------------
+TOTAL                                                              59     18    69%
+Coverage failure: total of 69 is less than fail-under=100

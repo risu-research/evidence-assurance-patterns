@@ -1,0 +1,16 @@
+{
+  "argv": [
+    "run",
+    "--include=/opt/pyvenv/lib/python3.13/site-packages/jsonschema/_types.py",
+    "--context=gamma",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--assert=plain",
+    "/opt/pyvenv/lib/python3.13/site-packages/jsonschema/tests/test_types.py::TestTypeChecker::test_is_type"
+  ],
+  "rc": 0,
+  "ms": 3551.04361
+}

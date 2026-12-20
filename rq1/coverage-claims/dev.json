@@ -1,0 +1,3193 @@
+{
+  "coverage": "7.13.3",
+  "phase": "dev",
+  "provenance": [
+    {
+      "distribution": "networkx",
+      "record_verified": true,
+      "relative_path": "networkx/algorithms/tests/test_boundary.py",
+      "sha256": "d4e489877d85605840558079ceac6164611764b4b41cfa7d92f7c766f5a60f7a",
+      "version": "3.6.1"
+    },
+    {
+      "distribution": "networkx",
+      "record_verified": true,
+      "relative_path": "networkx/algorithms/boundary.py",
+      "sha256": "ab726d5acb269fdc820769817648ca66391ac66061906f7f7493b39ae262428b",
+      "version": "3.6.1"
+    },
+    {
+      "distribution": "coverage",
+      "record_verified": true,
+      "relative_path": "coverage/cmdline.py",
+      "sha256": "9324ec49a5e178cc01819e4986306b1020116c06086c6176a100985b60453b2d",
+      "version": "7.13.3"
+    },
+    {
+      "distribution": "coverage",
+      "record_verified": true,
+      "relative_path": "coverage/sqldata.py",
+      "sha256": "4d7d9eb0ad39168bd69152f8a22fb2c2da7c0b62b2ef5e19147f499c713b9415",
+      "version": "7.13.3"
+    },
+    {
+      "distribution": "coverage",
+      "record_verified": true,
+      "relative_path": "coverage/numbits.py",
+      "sha256": "e01d7bd6a4db1f26745839d81a31a8e39ebf3c2da30d949edb617d282ae66784",
+      "version": "7.13.3"
+    }
+  ],
+  "pytest": "9.0.2",
+  "rows": [
+    {
+      "after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0",
+          ".coverage.s1"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "alpha"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            ".coverage.s1",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "before": {
+        "primary": [
+          "ABSENT"
+        ],
+        "shard_names": [
+          ".coverage.s0",
+          ".coverage.s1"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "alpha"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            ".coverage.s1",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "case": "keep",
+      "count_after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0",
+          ".coverage.s1"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ],
+          [
+            ".coverage.s1",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_before": {
+        "primary": [
+          "ABSENT"
+        ],
+        "shard_names": [
+          ".coverage.s0",
+          ".coverage.s1"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ],
+          [
+            ".coverage.s1",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      },
+      "path": "evidence/dev/keep",
+      "rc": 0,
+      "review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      }
+    },
+    {
+      "after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [],
+        "shard_semantic": []
+      },
+      "before": {
+        "primary": [
+          "ABSENT"
+        ],
+        "shard_names": [
+          ".coverage.s0",
+          ".coverage.s1"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "alpha"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ],
+          [
+            ".coverage.s1",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "case": "consume",
+      "count_after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [],
+        "shard_semantic": []
+      },
+      "count_before": {
+        "primary": [
+          "ABSENT"
+        ],
+        "shard_names": [
+          ".coverage.s0",
+          ".coverage.s1"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ],
+          [
+            ".coverage.s1",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      },
+      "path": "evidence/dev/consume",
+      "rc": 0,
+      "review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      }
+    },
+    {
+      "after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "alpha"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "before": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "alpha"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "alpha"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "case": "duplicate",
+      "count_after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_before": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      },
+      "path": "evidence/dev/duplicate",
+      "rc": 0,
+      "review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      }
+    },
+    {
+      "after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "beta"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "beta"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "before": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "case": "replace",
+      "count_after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_before": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      },
+      "path": "evidence/dev/replace",
+      "rc": 0,
+      "review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      }
+    },
+    {
+      "after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha",
+                    "beta"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "before": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              [
+                [
+                  1,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  12,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  14,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  16,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  19,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  20,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  110,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  111,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  162,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  163,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  166,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  167,
+                  [
+                    "alpha"
+                  ]
+                ],
+                [
+                  168,
+                  [
+                    "alpha"
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  [
+                    [
+                      1,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      12,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      14,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      16,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      19,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      20,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      110,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      111,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      162,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      163,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      166,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      167,
+                      [
+                        "beta"
+                      ]
+                    ],
+                    [
+                      168,
+                      [
+                        "beta"
+                      ]
+                    ]
+                  ]
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "case": "append",
+      "count_after": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_before": {
+        "primary": [
+          "PRESENT",
+          [
+            [
+              "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+              13
+            ]
+          ]
+        ],
+        "shard_names": [
+          ".coverage.s0"
+        ],
+        "shard_semantic": [
+          [
+            ".coverage.s0",
+            [
+              "PRESENT",
+              [
+                [
+                  "/opt/pyvenv/lib/python3.13/site-packages/networkx/algorithms/boundary.py",
+                  13
+                ]
+              ]
+            ]
+          ]
+        ]
+      },
+      "count_review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      },
+      "path": "evidence/dev/append",
+      "rc": 0,
+      "review": {
+        "primary": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "CHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_names": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        },
+        "shard_semantic": {
+          "answers": {
+            "endpoint": {
+              "source": "snapshot",
+              "value": "UNCHANGED"
+            },
+            "exit_report": {
+              "source": "report",
+              "value": [
+                0
+              ]
+            },
+            "history_nonidentity": {
+              "source": null,
+              "value": "UNKNOWN"
+            },
+            "trace_activity": {
+              "source": null,
+              "value": "UNKNOWN"
+            }
+          },
+          "attribution": "UNESTABLISHED",
+          "completeness": "UNESTABLISHED",
+          "diagnostics": [],
+          "retry": false,
+          "selected": [
+            "report",
+            "snapshot"
+          ]
+        }
+      }
+    }
+  ],
+  "timing": []
+}

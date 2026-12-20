@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use this artifact, please cite it using the metadata below."
+title: "Evidence Assurance Patterns: Replication Package"
+type: software
+authors:
+  - family-names: Lee
+    given-names: Moon Hwan
+    orcid: "https://orcid.org/0009-0003-9139-3742"
+repository-code: "https://github.com/risu-research/evidence-assurance-patterns"

@@ -1,0 +1,21 @@
+{
+  "argv": [
+    "/opt/pyvenv/bin/python",
+    "-m",
+    "coverage",
+    "run",
+    "--include=/tmp/b196-_pzkx5ry/repo/networkx/algorithms/boundary.py",
+    "-m",
+    "pytest",
+    "-q",
+    "-p",
+    "no:cacheprovider",
+    "--assert=plain",
+    "--junitxml=/mnt/data/b196_work/evidence/dev/runs/good/junit.xml",
+    "/tmp/b196-_pzkx5ry/repo/networkx/algorithms/tests/test_boundary.py::TestNodeBoundary::test_path_graph"
+  ],
+  "elapsed_ms": 7219.232946,
+  "git_status": "",
+  "head": "88650757260f4ac4cffa19c162398477b927261b",
+  "rc": 0
+}

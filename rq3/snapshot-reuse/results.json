@@ -1,0 +1,2333 @@
+{
+  "cases": [
+    {
+      "case": "risu-research/risu-probe/original",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 8113,
+            "direct": 5949,
+            "session": 3826
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 19983008,
+            "session": 35427046,
+            "b200": 15138057
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            },
+            "direct": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "session": 14698021,
+            "b200": 14189843,
+            "direct": 14542336
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "MATCH"
+            },
+            "direct": {
+              "registration": "MATCH"
+            },
+            "session": {
+              "registration": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 15095902,
+            "direct": 14300259,
+            "session": 15894
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "MATCH"
+            },
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 14709059,
+            "session": 15283,
+            "b200": 14416615
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 14182,
+            "b200": 14444458,
+            "direct": 14517449
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 14991515,
+            "direct": 14448604,
+            "session": 19039
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 5178,
+            "session": 3696,
+            "b200": 2784
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 21787673,
+      "size": 21787673
+    },
+    {
+      "case": "risu-research/risu-probe/wrong_run",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "DIFFER"
+            },
+            "direct": {
+              "metadata": "DIFFER"
+            },
+            "session": {
+              "metadata": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 9975,
+            "direct": 7201,
+            "session": 3325
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 14899366,
+            "session": 26605795,
+            "b200": 14789640
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            },
+            "direct": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "session": 14498769,
+            "b200": 14811613,
+            "direct": 14713906
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "DIFFER"
+            },
+            "direct": {
+              "registration": "DIFFER"
+            },
+            "session": {
+              "registration": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 9334,
+            "direct": 3856,
+            "session": 3866
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "MATCH"
+            },
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 14524880,
+            "session": 12929,
+            "b200": 14342904
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 12619,
+            "b200": 15092478,
+            "direct": 14738693
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 15742299,
+            "direct": 15018766,
+            "session": 16205
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 4306,
+            "session": 3936,
+            "b200": 2704
+          }
+        }
+      ],
+      "b200_calls": 5,
+      "session_calls": 2,
+      "source_bytes": 21787673,
+      "size": 21787673
+    },
+    {
+      "case": "risu-research/risu-probe/missing_head",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "UNKNOWN"
+            },
+            "direct": {
+              "metadata": "UNKNOWN"
+            },
+            "session": {
+              "metadata": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 8613,
+            "direct": 6049,
+            "session": 3555
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 14822019,
+            "session": 24401595,
+            "b200": 14804822
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            },
+            "direct": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "session": 14696539,
+            "b200": 14997945,
+            "direct": 14717220
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "UNKNOWN"
+            },
+            "direct": {
+              "registration": "UNKNOWN"
+            },
+            "session": {
+              "registration": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 14738162,
+            "direct": 14565692,
+            "session": 15434
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "MATCH"
+            },
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 14630880,
+            "session": 14321,
+            "b200": 14699714
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 14742,
+            "b200": 14587575,
+            "direct": 14485871
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 14678571,
+            "direct": 14373291,
+            "session": 16976
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 5528,
+            "session": 3685,
+            "b200": 3095
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 21787673,
+      "size": 21787673
+    },
+    {
+      "case": "risu-research/risu-probe/wrong_digest",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 9434,
+            "direct": 7060,
+            "session": 4176
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "DIFFER"
+            },
+            "session": {
+              "archive": "DIFFER"
+            },
+            "b200": {
+              "archive": "DIFFER"
+            }
+          },
+          "times": {
+            "direct": 14590660,
+            "session": 24721929,
+            "b200": 15312259
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            },
+            "direct": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 15693795,
+            "b200": 14520192,
+            "direct": 14548295
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "DIFFER"
+            },
+            "direct": {
+              "registration": "DIFFER"
+            },
+            "session": {
+              "registration": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 14389104,
+            "direct": 14150024,
+            "session": 15914
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "UNKNOWN"
+            },
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 14675748,
+            "session": 14612,
+            "b200": 14773224
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "DIFFER",
+              "member": "UNKNOWN",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "DIFFER",
+              "member": "UNKNOWN",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "DIFFER",
+              "member": "UNKNOWN",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 15092,
+            "b200": 14375113,
+            "direct": 14649528
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "DIFFER"
+            },
+            "direct": {
+              "archive": "DIFFER"
+            },
+            "session": {
+              "archive": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 14643177,
+            "direct": 14707376,
+            "session": 15443
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 5048,
+            "session": 3836,
+            "b200": 2814
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 21787673,
+      "size": 21787673
+    },
+    {
+      "case": "risu-research/risu-probe/missing_member",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 8092,
+            "direct": 5679,
+            "session": 3595
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 15044214,
+            "session": 25199951,
+            "b200": 15256755
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            },
+            "direct": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 14824381,
+            "b200": 14027648,
+            "direct": 14654485
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "MATCH"
+            },
+            "direct": {
+              "registration": "MATCH"
+            },
+            "session": {
+              "registration": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 14425459,
+            "direct": 15142784,
+            "session": 17226
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "UNKNOWN"
+            },
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 15445681,
+            "session": 17286,
+            "b200": 15062471
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "UNKNOWN",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "UNKNOWN",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "UNKNOWN",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 16715,
+            "b200": 15105938,
+            "direct": 14441133
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 16247923,
+            "direct": 15373061,
+            "session": 17837
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 5428,
+            "session": 4126,
+            "b200": 2864
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 21787673,
+      "size": 21787673
+    },
+    {
+      "case": "risu-research/risu-probe/missing_digest",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 8382,
+            "direct": 3275,
+            "session": 3656
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "UNKNOWN"
+            },
+            "session": {
+              "archive": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 2474,
+            "session": 3135,
+            "b200": 2654
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            },
+            "direct": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 2895,
+            "b200": 2474,
+            "direct": 1873
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "UNKNOWN"
+            },
+            "direct": {
+              "registration": "UNKNOWN"
+            },
+            "session": {
+              "registration": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 2824,
+            "direct": 1892,
+            "session": 2564
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "UNKNOWN"
+            },
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 1822,
+            "session": 2614,
+            "b200": 2463
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "UNKNOWN",
+              "member": "UNKNOWN",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "UNKNOWN",
+              "member": "UNKNOWN",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "UNKNOWN",
+              "member": "UNKNOWN",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 3806,
+            "b200": 3125,
+            "direct": 2013
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "UNKNOWN"
+            },
+            "session": {
+              "archive": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 2754,
+            "direct": 1953,
+            "session": 3005
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 1793,
+            "session": 2834,
+            "b200": 2473
+          }
+        }
+      ],
+      "b200_calls": 0,
+      "session_calls": 0,
+      "source_bytes": 0,
+      "size": 21787673
+    },
+    {
+      "case": "pytest-dev/pytest/original",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 4136,
+            "direct": 5609,
+            "session": 4186
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 134923,
+            "session": 716863,
+            "b200": 54202
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            },
+            "direct": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "session": 168996,
+            "b200": 106672,
+            "direct": 154243
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "MATCH"
+            },
+            "direct": {
+              "registration": "MATCH"
+            },
+            "session": {
+              "registration": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 44367,
+            "direct": 30456,
+            "session": 5468
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "MATCH"
+            },
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 75514,
+            "session": 5519,
+            "b200": 66380
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 5878,
+            "b200": 71598,
+            "direct": 251781
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 54051,
+            "direct": 33430,
+            "session": 5328
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 3635,
+            "session": 3115,
+            "b200": 2364
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 2898,
+      "size": 2898
+    },
+    {
+      "case": "pytest-dev/pytest/wrong_run",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "DIFFER"
+            },
+            "direct": {
+              "metadata": "DIFFER"
+            },
+            "session": {
+              "metadata": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 5649,
+            "direct": 4607,
+            "session": 2714
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 65870,
+            "session": 645866,
+            "b200": 43816
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            },
+            "direct": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "session": 89946,
+            "b200": 103226,
+            "direct": 71287
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "DIFFER"
+            },
+            "direct": {
+              "registration": "DIFFER"
+            },
+            "session": {
+              "registration": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 4136,
+            "direct": 2855,
+            "session": 2774
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "MATCH"
+            },
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 65289,
+            "session": 4718,
+            "b200": 62264
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 4747,
+            "b200": 60181,
+            "direct": 59590
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 28303,
+            "direct": 24898,
+            "session": 3826
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 2735,
+            "session": 2424,
+            "b200": 1853
+          }
+        }
+      ],
+      "b200_calls": 5,
+      "session_calls": 2,
+      "source_bytes": 2898,
+      "size": 2898
+    },
+    {
+      "case": "pytest-dev/pytest/missing_head",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "UNKNOWN"
+            },
+            "direct": {
+              "metadata": "UNKNOWN"
+            },
+            "session": {
+              "metadata": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 5919,
+            "direct": 4486,
+            "session": 3164
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 51217,
+            "session": 558334,
+            "b200": 45609
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            },
+            "direct": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "session": 91298,
+            "b200": 75985,
+            "direct": 66361
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "UNKNOWN"
+            },
+            "direct": {
+              "registration": "UNKNOWN"
+            },
+            "session": {
+              "registration": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 30836,
+            "direct": 27511,
+            "session": 4987
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "MATCH"
+            },
+            "session": {
+              "member": "MATCH"
+            },
+            "b200": {
+              "member": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 66210,
+            "session": 4797,
+            "b200": 61863
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "MATCH",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 5378,
+            "b200": 62895,
+            "direct": 63196
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 39730,
+            "direct": 105470,
+            "session": 7111
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 4287,
+            "session": 3405,
+            "b200": 2354
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 2898,
+      "size": 2898
+    },
+    {
+      "case": "pytest-dev/pytest/wrong_digest",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 8052,
+            "direct": 5769,
+            "session": 3315
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "DIFFER"
+            },
+            "session": {
+              "archive": "DIFFER"
+            },
+            "b200": {
+              "archive": "DIFFER"
+            }
+          },
+          "times": {
+            "direct": 62385,
+            "session": 727510,
+            "b200": 47482
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            },
+            "direct": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 128664,
+            "b200": 86661,
+            "direct": 70146
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "DIFFER"
+            },
+            "direct": {
+              "registration": "DIFFER"
+            },
+            "session": {
+              "registration": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 32469,
+            "direct": 29605,
+            "session": 5388
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "UNKNOWN"
+            },
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 66851,
+            "session": 4888,
+            "b200": 64137
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "DIFFER",
+              "member": "UNKNOWN",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "DIFFER",
+              "member": "UNKNOWN",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "DIFFER",
+              "member": "UNKNOWN",
+              "registration": "DIFFER",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 5348,
+            "b200": 63436,
+            "direct": 60411
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "DIFFER"
+            },
+            "direct": {
+              "archive": "DIFFER"
+            },
+            "session": {
+              "archive": "DIFFER"
+            }
+          },
+          "times": {
+            "b200": 28233,
+            "direct": 28543,
+            "session": 4587
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 3455,
+            "session": 3005,
+            "b200": 2454
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 2898,
+      "size": 2898
+    },
+    {
+      "case": "pytest-dev/pytest/missing_member",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 4858,
+            "direct": 4176,
+            "session": 2694
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            },
+            "b200": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "direct": 51157,
+            "session": 520947,
+            "b200": 44457
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            },
+            "direct": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 38288,
+            "b200": 32479,
+            "direct": 27161
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "MATCH"
+            },
+            "direct": {
+              "registration": "MATCH"
+            },
+            "session": {
+              "registration": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 26560,
+            "direct": 26339,
+            "session": 4316
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "UNKNOWN"
+            },
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 28494,
+            "session": 4427,
+            "b200": 27041
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "MATCH",
+              "member": "UNKNOWN",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "MATCH",
+              "member": "UNKNOWN",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "MATCH",
+              "member": "UNKNOWN",
+              "registration": "MATCH",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 4947,
+            "b200": 28102,
+            "direct": 27792
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "MATCH"
+            },
+            "direct": {
+              "archive": "MATCH"
+            },
+            "session": {
+              "archive": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 25849,
+            "direct": 25368,
+            "session": 4046
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 3245,
+            "session": 2794,
+            "b200": 2363
+          }
+        }
+      ],
+      "b200_calls": 6,
+      "session_calls": 2,
+      "source_bytes": 2898,
+      "size": 2898
+    },
+    {
+      "case": "pytest-dev/pytest/missing_digest",
+      "rows": [
+        {
+          "q": [
+            "metadata"
+          ],
+          "out": {
+            "b200": {
+              "metadata": "MATCH"
+            },
+            "direct": {
+              "metadata": "MATCH"
+            },
+            "session": {
+              "metadata": "MATCH"
+            }
+          },
+          "times": {
+            "b200": 5718,
+            "direct": 2483,
+            "session": 2945
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "direct": {
+              "archive": "UNKNOWN"
+            },
+            "session": {
+              "archive": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 1993,
+            "session": 4888,
+            "b200": 2313
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            },
+            "direct": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 2504,
+            "b200": 2274,
+            "direct": 1642
+          }
+        },
+        {
+          "q": [
+            "registration"
+          ],
+          "out": {
+            "b200": {
+              "registration": "UNKNOWN"
+            },
+            "direct": {
+              "registration": "UNKNOWN"
+            },
+            "session": {
+              "registration": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 2554,
+            "direct": 1652,
+            "session": 2564
+          }
+        },
+        {
+          "q": [
+            "member"
+          ],
+          "out": {
+            "direct": {
+              "member": "UNKNOWN"
+            },
+            "session": {
+              "member": "UNKNOWN"
+            },
+            "b200": {
+              "member": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 1752,
+            "session": 2323,
+            "b200": 2214
+          }
+        },
+        {
+          "q": [
+            "archive",
+            "member",
+            "registration",
+            "producer_job",
+            "authenticated_provenance"
+          ],
+          "out": {
+            "session": {
+              "archive": "UNKNOWN",
+              "member": "UNKNOWN",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "b200": {
+              "archive": "UNKNOWN",
+              "member": "UNKNOWN",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "UNKNOWN",
+              "member": "UNKNOWN",
+              "registration": "UNKNOWN",
+              "producer_job": "UNKNOWN",
+              "authenticated_provenance": "UNKNOWN"
+            }
+          },
+          "times": {
+            "session": 2975,
+            "b200": 2453,
+            "direct": 1652
+          }
+        },
+        {
+          "q": [
+            "archive"
+          ],
+          "out": {
+            "b200": {
+              "archive": "UNKNOWN"
+            },
+            "direct": {
+              "archive": "UNKNOWN"
+            },
+            "session": {
+              "archive": "UNKNOWN"
+            }
+          },
+          "times": {
+            "b200": 2264,
+            "direct": 1542,
+            "session": 2273
+          }
+        },
+        {
+          "q": [
+            "producer_job"
+          ],
+          "out": {
+            "direct": {
+              "producer_job": "UNKNOWN"
+            },
+            "session": {
+              "producer_job": "UNKNOWN"
+            },
+            "b200": {
+              "producer_job": "UNKNOWN"
+            }
+          },
+          "times": {
+            "direct": 1763,
+            "session": 2444,
+            "b200": 2083
+          }
+        }
+      ],
+      "b200_calls": 0,
+      "session_calls": 0,
+      "source_bytes": 0,
+      "size": 2898
+    }
+  ],
+  "controls": {
+    "first": {
+      "member": "MATCH"
+    },
+    "old_snapshot": {
+      "member": "MATCH"
+    },
+    "new_session": {
+      "archive": "DIFFER",
+      "member": "UNKNOWN"
+    },
+    "same_size_mtime": true
+  }
+}

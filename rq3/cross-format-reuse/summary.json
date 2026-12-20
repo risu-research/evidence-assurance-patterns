@@ -1,0 +1,17 @@
+{
+  "queries": {
+    "zip": 192,
+    "sqlite": 192
+  },
+  "controls": 24,
+  "median_ms_sum": {
+    "zip": {
+      "common": 3.972096,
+      "direct": 1.443542
+    },
+    "sqlite": {
+      "common": 2.0878810000000003,
+      "direct": 1.92688
+    }
+  }
+}

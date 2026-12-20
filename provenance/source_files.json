@@ -1,0 +1,742 @@
+[
+  {
+    "path": "rq1/coverage-claims/audit.json",
+    "sha256": "713464f4be5b2e8543a9f52ae5a20b8ef568a26609cc1e69c78558cfb4c12e9c",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/audit.py",
+    "sha256": "5ab45f5a7351d250d17c223f40d1d7c8e5e8965273b5c3431b9f3bf58f668bb1",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/dev.json",
+    "sha256": "07f6f6504afded57c8b05af32878de6879015b82de9e6bc17411d17140365652",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/eval.json",
+    "sha256": "e5adf8537f0aa80f4cd12870df308ab2866df6c37337b05885bd05dc5ab881b4",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/after/.coverage",
+    "sha256": "e2f854e5943bf2e72208b961ad2ec6bfea29090ef9523b1621e45c00aa85a506",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/after/.coverage.s0",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/before/.coverage",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/before/.coverage.s0",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/logs/command.json",
+    "sha256": "ea85c59eecb96f0789d68e97728ae2018b24f919db4000f7050dad5eb3b07864",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/append/logs/stdout.txt",
+    "sha256": "b5088521161981faec79b795c305891136265eb5ca3385de99d1f5ec337a3dc5",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/consume/after/.coverage",
+    "sha256": "665e176e8790cb963f76776e1b1060959421ab2d04fc68959a60c4f7b48f92e0",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/consume/before/.coverage.s0",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/consume/before/.coverage.s1",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/consume/logs/command.json",
+    "sha256": "f0edc22bd66519b87ec11d51df78ec532671a4f3043ce5d4d17c2577824940d9",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/consume/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/consume/logs/stdout.txt",
+    "sha256": "e2d4704fffbc55dd85c33bef8a609a1579e4c17f5c78f2aad28dcffe1a1360d3",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/after/.coverage",
+    "sha256": "0e23f25f111cfbf72e6d4784c4ca63b5d83ad90ed5e96ccdc5217e96ea530dc1",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/after/.coverage.s0",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/before/.coverage",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/before/.coverage.s0",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/logs/command.json",
+    "sha256": "57fb188b8562c7c036cdb05646f2f841a30002e4a8073286ca7f1b9f46513a95",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/duplicate/logs/stdout.txt",
+    "sha256": "b5088521161981faec79b795c305891136265eb5ca3385de99d1f5ec337a3dc5",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/after/.coverage",
+    "sha256": "665e176e8790cb963f76776e1b1060959421ab2d04fc68959a60c4f7b48f92e0",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/after/.coverage.s0",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/after/.coverage.s1",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/before/.coverage.s0",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/before/.coverage.s1",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/logs/command.json",
+    "sha256": "9a5760030af72de1193f2f184d14a806d381c171467cefff40424e6546dea123",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/keep/logs/stdout.txt",
+    "sha256": "e2d4704fffbc55dd85c33bef8a609a1579e4c17f5c78f2aad28dcffe1a1360d3",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/after/.coverage",
+    "sha256": "30462df186aef2b525b4dd2d3516b41755bb50d0e59aae1c7e3f47bcab9c7122",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/after/.coverage.s0",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/before/.coverage",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/before/.coverage.s0",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/logs/command.json",
+    "sha256": "8960c94582e1ca00eee0fe2cf2060f75db101cc88ae489e04e345d19c0a20f4d",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/replace/logs/stdout.txt",
+    "sha256": "b5088521161981faec79b795c305891136265eb5ca3385de99d1f5ec337a3dc5",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/a/.coverage",
+    "sha256": "6cb0d8c7c7ca4217fe3356912b76dc8d41f8faa2f2ec06f66466c8237bbb33f2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/a/logs/command.json",
+    "sha256": "89329a9140fc96af7c302f5008ea05e9981d64f0b9a856f5f68a921519a8b3f3",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/a/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/a/logs/stdout.txt",
+    "sha256": "93c97c10af4fc8b54296201243c032c5e8295479ca6b4adc06019033d6f9e282",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/b/.coverage",
+    "sha256": "755b866a75a35c995a1d54a90acfa43a42c37a056c2af7a7741b2ee9f0ee974a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/b/logs/command.json",
+    "sha256": "6a17ecc6b00ad9d3ba1fae664c43385b0d3ba5bbd11b531ac5733200384e1b9d",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/b/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/dev/seeds/b/logs/stdout.txt",
+    "sha256": "f69b41b567fe2583118441e8e8390afa756eecb8625fa01f5e10bcff2c1cef10",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/after/.coverage",
+    "sha256": "34a1b345c6dc550483c42762ad9e0fd5a22aa8e048304d62884a965952308994",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/after/.coverage.s0",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/before/.coverage.s0",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/logs/command.json",
+    "sha256": "b3c6f7228dc57f302c1046a861569d107b6103cfc9336c9b50bce6dca4bb6ad7",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/append/logs/stdout.txt",
+    "sha256": "b5088521161981faec79b795c305891136265eb5ca3385de99d1f5ec337a3dc5",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/consume/after/.coverage",
+    "sha256": "bca89aa5cb174eb35a9b4f404a891c43df20bd51d357178a65d7cd578da6e8b0",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/consume/before/.coverage.s0",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/consume/before/.coverage.s1",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/consume/logs/command.json",
+    "sha256": "9a8b39b222f3ad02a62bebe5e5bd999a859768cde7f9993ca42228708591ba2f",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/consume/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/consume/logs/stdout.txt",
+    "sha256": "e2d4704fffbc55dd85c33bef8a609a1579e4c17f5c78f2aad28dcffe1a1360d3",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/after/.coverage",
+    "sha256": "e56c83a3c178d5564959b5937c0e8298c1bdab068a07a1acf59f241d7265de5f",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/after/.coverage.s0",
+    "sha256": "e7718eb190a70bec9d73efbfda8f44942c24311bfa2697130144cde7dfed011c",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/before/.coverage.s0",
+    "sha256": "e7718eb190a70bec9d73efbfda8f44942c24311bfa2697130144cde7dfed011c",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/logs/command.json",
+    "sha256": "a533ef8f5de8ceb2958ce3b7b699d56f4a1d644ee52d2415cb3235587b07762a",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/context/logs/stdout.txt",
+    "sha256": "b5088521161981faec79b795c305891136265eb5ca3385de99d1f5ec337a3dc5",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/after/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/after/.coverage.s0",
+    "sha256": "1392877e0a2f64560ca2895c670ed7223a16900dda5091e0b8568bcfbc52ff8b",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/before/.coverage.s0",
+    "sha256": "1392877e0a2f64560ca2895c670ed7223a16900dda5091e0b8568bcfbc52ff8b",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/logs/command.json",
+    "sha256": "81a981a02ee7499f647f5f644f0edbddede45d878b69e4d5d322c4ef9e1fd28b",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/logs/stderr.txt",
+    "sha256": "fbbcb0ef2d02bcae29a3b0807ade92ae7d21c4238e7e6421d1959ac8191f88b2",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/corrupt/logs/stdout.txt",
+    "sha256": "808bc1bd969761fb14745c7ac742d5e45e910a1b4e294e67371d306139bb386e",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/erase/after/.coverage.s0",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/erase/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/erase/before/.coverage.s0",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/erase/logs/command.json",
+    "sha256": "2c9c1d11e4dea30c18e1785ac992ae4a1c0f8c852d2cd013972de8da94ed4a05",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/erase/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/erase/logs/stdout.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/after/.coverage",
+    "sha256": "bca89aa5cb174eb35a9b4f404a891c43df20bd51d357178a65d7cd578da6e8b0",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/after/.coverage.s0",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/after/.coverage.s1",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/before/.coverage.s0",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/before/.coverage.s1",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/logs/command.json",
+    "sha256": "b5102210656212865eac7f80808277a594011a5ce686f4550eee4d7a7d64bbc7",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/keep/logs/stdout.txt",
+    "sha256": "e2d4704fffbc55dd85c33bef8a609a1579e4c17f5c78f2aad28dcffe1a1360d3",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/missing/after/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/missing/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/missing/logs/command.json",
+    "sha256": "5e28a2cfba2e0b61188688ec1c1ad6e3ce621dec8f20a2fdd8b5890bd27f3869",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/missing/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/missing/logs/stdout.txt",
+    "sha256": "c85e96e2b11d424b813a35e89d66dcf21c47d93500e322e11434ea88b9a336ed",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/after/.coverage",
+    "sha256": "1da005724e63a7e01c85aceae8e516a1a4019009d1488d5f2c4597bf6be910ae",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/after/.coverage.s0",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/before/.coverage.s0",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/logs/command.json",
+    "sha256": "a186a66029ffb4c1b312d711151ef329916cf19997976ee5acff545b4188bdf6",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/replace/logs/stdout.txt",
+    "sha256": "b5088521161981faec79b795c305891136265eb5ca3385de99d1f5ec337a3dc5",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/a/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/a/logs/command.json",
+    "sha256": "99ef20a2f36f8e1ae27a711cf17605010b7d2ea57f8a134187757d1ffa779403",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/a/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/a/logs/stdout.txt",
+    "sha256": "3b4875dc515d55439d8abed80997ab1489b094e334bc63b66b9e80213b49f41e",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/b/.coverage",
+    "sha256": "cce8b460f102a468766c987da679d92051a015bd45498b0b4228341204c7b986",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/b/logs/command.json",
+    "sha256": "06e550d08224d490694a7bf5c04e29d0c8669e0a58124fb95529f2e736cbfe62",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/b/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/b/logs/stdout.txt",
+    "sha256": "fee1b06fef83902f6c6dcfdcf736e2ed3fc88d11ce69548eee59757d9438f620",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/c/.coverage",
+    "sha256": "e7718eb190a70bec9d73efbfda8f44942c24311bfa2697130144cde7dfed011c",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/c/logs/command.json",
+    "sha256": "a67bef86c41d887a1d1a6a16181c68c21d33337109f8e8cf182e5170476c1776",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/c/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/seeds/c/logs/stdout.txt",
+    "sha256": "80f878abea1975bdf94853b925b5bd216c7bb801107ad91a882c07f48eedaf52",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/threshold/after/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/threshold/before/.coverage",
+    "sha256": "c7d234de8292d61f40aafb622c6792eb2fd34f77319bdad4dbc7d04c87e89258",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/threshold/logs/command.json",
+    "sha256": "5e0e88318cf7bd1cd3685adf752f5b9cab5c1e7066d7f188ca84cf6e0fb323c3",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/threshold/logs/stderr.txt",
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/coverage-claims/evidence/eval/threshold/logs/stdout.txt",
+    "sha256": "7e8a0daf0cca02638c025725ce0e4435f0a0c3e50c39dd8b512788332116555f",
+    "source": "Recorded experiment evidence: rq1/coverage-claims"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/provenance.json",
+    "sha256": "86932bc0eb2bdd575c748464596dc34b906ded80bdce44a61bb3fb6891133048",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/runs/alt/command.json",
+    "sha256": "f08d1207dfaae332d442b66d426f5e4fdf61dbd0a1c33d4c3776a0cd8ae738c3",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/runs/alt/coverage.db",
+    "sha256": "986fded3f99da6ee0a38d749600e11baeb7cdb3d7ee0876a9e5e25869190fe2b",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/runs/bad/command.json",
+    "sha256": "38a8ceb7d5a2390ec725af24522709e7c8bd590c3cca69f0be1548a2af475d7f",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/runs/bad/coverage.db",
+    "sha256": "986fded3f99da6ee0a38d749600e11baeb7cdb3d7ee0876a9e5e25869190fe2b",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/runs/good/command.json",
+    "sha256": "89e26ba59c07aecc465801305b6c7d06a617c944227aa9ecef4f5f4773101101",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/dev/runs/good/coverage.db",
+    "sha256": "986fded3f99da6ee0a38d749600e11baeb7cdb3d7ee0876a9e5e25869190fe2b",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/provenance.json",
+    "sha256": "f9dd5f81430dc8ca717cf7295be0790c1d498409c2535328ddeeb9a3a6ce1660",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/alt/command.json",
+    "sha256": "16f104d36486203269f4df2a5d85e992affa4cb250b858ae10d86043a01e8efc",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/alt/coverage.db",
+    "sha256": "505c1722ed7f3a49a5fba246d228aa667550e1e8d7cc18d6cbf116ff6f81ac0c",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/bad/command.json",
+    "sha256": "7de88d4992aa77b886173467aaaca65d6e780e2e189328f4d8461d1b29772c0a",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/bad/coverage.db",
+    "sha256": "3a9268838a136387d31733bf5e97ff8f6e43e2ef10bc0380c0b27b8f03c1bcaf",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/good/command.json",
+    "sha256": "69b41dc6ff112e92b503fb066807fc79d72a40e661c01377c0d8e12763e9a036",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/good/coverage.db",
+    "sha256": "3a9268838a136387d31733bf5e97ff8f6e43e2ef10bc0380c0b27b8f03c1bcaf",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/nocov/command.json",
+    "sha256": "afe97a7538ad7b5a6cfcca4311ab5b92f44a23132ca2c68344caa610649f986e",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq1/execution-outcomes/evidence/eval/runs/nocov/coverage.db",
+    "sha256": "310a51a70420357c57a02cfb2b8f5ee077dfc341a1f851c4a0924eba229c9533",
+    "source": "Recorded experiment evidence: rq1/execution-outcomes"
+  },
+  {
+    "path": "rq2/run.py",
+    "sha256": "0c45cab389d14ae47d9de3fe9a10b5142b4631c1c660c139ba10b36fde61bceb",
+    "source": "Recorded experiment evidence: rq2/run.py"
+  },
+  {
+    "path": "rq2/demo_original.py",
+    "sha256": "a1eefbf1b582feead4649cff2cba0ab3b521bd8d0a84782961a7b0508ddaa9a3",
+    "source": "Recorded experiment evidence: rq2/demo_original.py"
+  },
+  {
+    "path": "rq2/results.csv",
+    "sha256": "d89615b82707ad453eb43950ad7e3fdbf64d8576b4037cd8a07d5a221e77adc3",
+    "source": "Recorded experiment evidence: rq2/results.csv"
+  },
+  {
+    "path": "rq2/reports.json",
+    "sha256": "b681682a423d7919f61662084c2188218c5fcd66084f65ae1ada79e48446826c",
+    "source": "Recorded experiment evidence: rq2/reports.json"
+  },
+  {
+    "path": "rq2/LICENSE",
+    "sha256": "dbcb9a88a8eefd769182aeb7244f5881a2e806de6cb904956318e903f6974f9a",
+    "source": "Recorded experiment evidence: rq2/LICENSE"
+  },
+  {
+    "path": "rq2/risu_probe_evidence-0.2.0b1-py3-none-any.whl",
+    "sha256": "22e19d1fa088a8bd16c9098201b87cb2b036dbae2dd40c81aadc0aefa2d1c785",
+    "source": "Recorded experiment evidence: rq2/risu_probe_evidence-0.2.0b1-py3-none-any.whl"
+  },
+  {
+    "path": "rq3/selective-inspection/results.json",
+    "sha256": "adfd36e350586af3ab326639f8c0c85a27518f4aef8b9d6ba0dadbb0ea5f5f74",
+    "source": "Recorded experiment evidence: rq3/selective-inspection"
+  },
+  {
+    "path": "rq3/snapshot-reuse/results.json",
+    "sha256": "989480e76f3de8322dc6d83e61463fd0951d5baa6b9b30ea1966562a634037c3",
+    "source": "Recorded experiment evidence: rq3/snapshot-reuse"
+  },
+  {
+    "path": "rq3/observation-reuse/results.json",
+    "sha256": "d9ae9ff8c9e48c46e099f2498ec985496e015049e744cabef131c3daf3e0f6d0",
+    "source": "Recorded experiment evidence: rq3/observation-reuse"
+  },
+  {
+    "path": "rq3/cross-format-reuse/results.json",
+    "sha256": "2203bdc339f2712b5cc49b44cdeb3c8ec9da69270c2d60ce2853613e239d7d6c",
+    "source": "Recorded experiment evidence: rq3/cross-format-reuse"
+  },
+  {
+    "path": "rq3/cross-format-reuse/summary.json",
+    "sha256": "3c9250f3d7e172351ce4fb8fa007267a63889aa28d3c9b8908eee2c3fbe2706f",
+    "source": "Recorded experiment evidence: rq3/cross-format-reuse"
+  },
+  {
+    "path": "rq3/cross-format-reuse/evaluate.py",
+    "sha256": "df3ca725e46f23d57d03acc52b6047eaea452de0f7d86c15037cb2cd26bf8656",
+    "source": "Recorded experiment evidence: rq3/cross-format-reuse"
+  },
+  {
+    "path": "rq3/cross-format-reuse/audit.py",
+    "sha256": "5430626c0796af81b49596283166e56dcdce39b855a153512e50ae9d1d1e8967",
+    "source": "Recorded experiment evidence: rq3/cross-format-reuse"
+  },
+  {
+    "path": "rq3/cross-format-reuse/baseline.py",
+    "sha256": "d33e3e34170af75ac705bd4cd7503c5d2b6acd79b5a07e82363f4e74b3c95bbb",
+    "source": "Recorded experiment evidence: rq3/cross-format-reuse"
+  },
+  {
+    "path": "rq3/cross-format-reuse/common.py",
+    "sha256": "ec287e7a24f5b81e8ac9114609ec51f68678f7acb97386aa95a7d48ac27826d2",
+    "source": "Recorded experiment evidence: rq3/cross-format-reuse"
+  }
+]

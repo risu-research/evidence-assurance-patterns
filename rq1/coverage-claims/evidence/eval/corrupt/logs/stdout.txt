@@ -1,0 +1,2 @@
+Couldn't combine data file .coverage.s0: Couldn't use data file '/mnt/data/b195_work/evidence/eval/corrupt/work/.coverage.s0': file is not a database
+No usable data files

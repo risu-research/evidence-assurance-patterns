@@ -1,0 +1,215 @@
+{
+  "cases": [
+    {
+      "case": "keep",
+      "count_errors": [],
+      "phase": "dev",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "consume",
+      "count_errors": [],
+      "phase": "dev",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "CHANGED",
+        "shard_semantic": "CHANGED"
+      }
+    },
+    {
+      "case": "duplicate",
+      "count_errors": [],
+      "phase": "dev",
+      "rc": 0,
+      "relations": {
+        "primary": "UNCHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "replace",
+      "count_errors": [
+        "primary"
+      ],
+      "phase": "dev",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "append",
+      "count_errors": [
+        "primary"
+      ],
+      "phase": "dev",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "keep",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "consume",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "CHANGED",
+        "shard_semantic": "CHANGED"
+      }
+    },
+    {
+      "case": "replace",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "append",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "erase",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "threshold",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 2,
+      "relations": {
+        "primary": "UNCHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "missing",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 1,
+      "relations": {
+        "primary": "UNCHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "context",
+      "count_errors": [
+        "primary"
+      ],
+      "phase": "eval",
+      "rc": 0,
+      "relations": {
+        "primary": "CHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNCHANGED"
+      }
+    },
+    {
+      "case": "corrupt",
+      "count_errors": [],
+      "phase": "eval",
+      "rc": 1,
+      "relations": {
+        "primary": "UNCHANGED",
+        "shard_names": "UNCHANGED",
+        "shard_semantic": "UNKNOWN"
+      }
+    }
+  ],
+  "counts": {
+    "commands": 14,
+    "corrupt_db_reads": 2,
+    "keep_consume_pairs": 2,
+    "upstream_test_runs": 5,
+    "valid_db_reads": 54
+  },
+  "scores": {
+    "count": {
+      "correct": 38,
+      "unknown": 1,
+      "wrong": 3
+    },
+    "dev:count": {
+      "correct": 13,
+      "wrong": 2
+    },
+    "dev:exact": {
+      "correct": 15
+    },
+    "dev:exit_only": {
+      "unknown": 15
+    },
+    "eval:count": {
+      "correct": 25,
+      "unknown": 1,
+      "wrong": 1
+    },
+    "eval:exact": {
+      "correct": 26,
+      "unknown": 1
+    },
+    "eval:exit_only": {
+      "unknown": 27
+    },
+    "exact": {
+      "correct": 41,
+      "unknown": 1
+    },
+    "exit_only": {
+      "unknown": 42
+    }
+  },
+  "timing": {
+    "count_ms": 0.6548350000000001,
+    "exact_ms": 0.6960465,
+    "max_delta_ms": 4.2879499999999995,
+    "min_delta_ms": -0.23341200000000006,
+    "paired_delta_ms": 0.06812300000000004,
+    "pairs": 30
+  }
+}

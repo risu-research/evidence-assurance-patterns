@@ -1,0 +1,1634 @@
+{
+  "normal:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 465,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "MATCH"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "MATCH"
+  },
+  "normal:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 465,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "MATCH"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "MATCH"
+  },
+  "wrong_change:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 464,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "MATCH"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "MATCH"
+  },
+  "wrong_change:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 464,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "DIFFER",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "DIFFER"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "other_commit:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "DIFFER",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 466,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "other_commit:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "DIFFER",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 466,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "missing_copy:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "UNKNOWN",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUISITION_FAILED",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "UNKNOWN",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "UNKNOWN"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 465,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "UNKNOWN"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "UNKNOWN"
+  },
+  "missing_copy:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "UNKNOWN",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUISITION_FAILED",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "UNKNOWN",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "UNKNOWN"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 465,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "UNKNOWN"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "UNKNOWN"
+  },
+  "wrong_and_other:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "DIFFER",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 470,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "wrong_and_other:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "DIFFER",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 470,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "DIFFER",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "DIFFER"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "wrong_and_missing:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "UNKNOWN",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUISITION_FAILED",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "UNKNOWN",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "UNKNOWN"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 464,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "UNKNOWN"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "UNKNOWN"
+  },
+  "wrong_and_missing:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "UNKNOWN",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUISITION_FAILED",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "UNKNOWN",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "UNKNOWN"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 464,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "DIFFER",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "DIFFER"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "other_and_missing:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "UNKNOWN",
+          "declared_commit": "DIFFER",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUISITION_FAILED",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "UNKNOWN",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "UNKNOWN"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 466,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "other_and_missing:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "UNKNOWN",
+          "declared_commit": "DIFFER",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUISITION_FAILED",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "UNKNOWN",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "UNKNOWN"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 466,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "DIFFER"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "DIFFER"
+  },
+  "restored:0": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 465,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "MATCH"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "MATCH"
+  },
+  "restored:1": {
+    "actual_generation": "UNKNOWN",
+    "authentication": "UNKNOWN",
+    "current": {
+      "artifacts": [
+        {
+          "artifact_verdict": "MATCH",
+          "declared_commit": "MATCH",
+          "report": {
+            "actual_generation": "UNKNOWN",
+            "archive_acquisition": "ACQUIRED_BYTES",
+            "archive_bytes": "MATCH",
+            "archive_format": "CHECKED_SUBSET",
+            "archive_member_binding": "MATCH",
+            "attempt_binding": "UNKNOWN",
+            "authentication": "UNKNOWN",
+            "comparison_acquisition": "ACQUIRED_BYTES",
+            "declared_digest": "MATCH",
+            "effect": "UNKNOWN",
+            "job_binding": "UNKNOWN",
+            "live_consistency": "UNKNOWN",
+            "member_byte_equality": "MATCH",
+            "member_presence": "MATCH",
+            "question": "SUPPLIED_RECORD_AND_NAMED_MEMBER_OFFLINE_SUBSET",
+            "receipt_acquisition": "ACQUIRED_BYTES",
+            "receipt_digest": "MATCH",
+            "record_identity": "MATCH",
+            "record_independence": "UNKNOWN",
+            "record_source": "CALLER_SUPPLIED_UNAUTHENTICATED",
+            "retry_authorized": false,
+            "schema": "risu.artifact-review.v1",
+            "sqlite_format": "CHECKED_SUBSET",
+            "status": "REVIEWED",
+            "verdict": "MATCH"
+          },
+          "slot": 1
+        }
+      ],
+      "git": {
+        "actual_generation": "UNKNOWN",
+        "authentication": "UNKNOWN",
+        "effect": "UNKNOWN",
+        "live_consistency": "UNKNOWN",
+        "observation": {
+          "entries_examined": 2,
+          "object_bytes": 465,
+          "objects_read": 6,
+          "shared_directory_references": 0,
+          "tree_objects_read": 2,
+          "tree_visits": 2
+        },
+        "retry_authorized": false,
+        "review": {
+          "changes": [
+            {
+              "after": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "before": {
+                "bytes": "MATCH",
+                "mode": "MATCH",
+                "presence": "MATCH"
+              },
+              "slot": 1
+            }
+          ],
+          "delta_paths": "MATCH",
+          "format_agreement": "MATCH",
+          "observed_changes": 1,
+          "parent": "MATCH",
+          "required_changes": 1,
+          "status": "REVIEWED",
+          "verdict": "MATCH"
+        },
+        "schema": "risu.git-changed-tree-review.v1",
+        "scope": "CHANGED_TREE_REFERENCES_AND_REQUIRED_BLOBS",
+        "whole_tree_integrity": "UNKNOWN"
+      },
+      "plan_acquisition": "ACQUIRED_BYTES",
+      "plan_pin": "MATCH",
+      "required_artifacts": 1,
+      "status": "REVIEWED",
+      "verdict": "MATCH"
+    },
+    "effect": "UNKNOWN",
+    "live_consistency": "UNKNOWN",
+    "previous": {
+      "acquisition": "NOT_REQUESTED",
+      "pin": "UNKNOWN",
+      "plan_agreement": "UNKNOWN",
+      "previous": [],
+      "status": "NOT_REQUESTED",
+      "transitions": [],
+      "verdict": "UNKNOWN"
+    },
+    "retry_authorized": false,
+    "schema": "risu.task-review.v1",
+    "status": "REVIEWED",
+    "verdict": "MATCH"
+  }
+}
